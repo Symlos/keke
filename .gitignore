@@ -1,0 +1,25 @@
+# Godot 4
+.godot/
+.import/
+.export/
+
+# Exports compilés
+/build/
+/dist/
+/exports/
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Secrets locaux — ne jamais versionner
+.env
+.env.*
+!.env.example
